@@ -1,0 +1,17 @@
+# Welcome to the QRAdventure wiki!
+
+## Project Members
+* [Jack Opgenorth](https://github.com/JackOpgenorth)
+* [Michelle Lee](https://github.com/michehwl)
+* [Tyler Radke](https://github.com/tradke)
+* [Aaron Ferreira](https://github.com/abferrei)
+* [Huey Gonzales](https://github.com/philiponions)
+* [Logan Jones](https://github.com/LogarithmicJones)
+
+## Project Part 2 Deliverables
+* [Product Backlog]()
+* [User Interface and Storyboard]()
+* [Object-Oriented Analysis: CRC Cards]()
+
+## Project Part 3: Half-way Checkpoint
+* TO-DO
