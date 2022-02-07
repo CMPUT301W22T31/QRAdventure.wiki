@@ -9,9 +9,9 @@
 * [Logan Jones](https://github.com/LogarithmicJones)
 
 ## Project Part 2 Deliverables
-* [Product Backlog]()
-* [User Interface and Storyboard]()
-* [Object-Oriented Analysis: CRC Cards]()
+* [Product Backlog](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Product-Backlog)
+* [User Interface and Storyboard](https://github.com/CMPUT301W22T31/QRAdventure/wiki/User-Interface-and-Storyboard)
+* [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Object-Oriented-Analysis:-CRC-Cards)
 
 ## Project Part 3: Half-way Checkpoint
 * TO-DO
