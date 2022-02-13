@@ -25,7 +25,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.01.01 |
 | Description | As a player, I want to add new QR codes to my account. |
-| Rationale | Players can add a QR code to their account |
+| Rationale | Players can add new QR codes to their account. |
 | Risk Level | Medium |
 | Story Points | Medium |
 
@@ -33,7 +33,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.02.01 |
 | Description | As a player, I want to see what QR codes I have added to my account. |
-| Rationale | Players can view the QR codes they have added to their account. |
+| Rationale | Players can view a list of QR codes they have scanned. |
 | Risk Level | Medium |
 | Story Points | Low |
 
@@ -49,7 +49,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.04.01 |
 | Description | As a player, I want to see my highest and lowest scoring QR codes. |
-| Rationale | Players can view their highest and lowest scoring QR codes |
+| Rationale | Players can view their highest and lowest scoring QR codes on their profile. |
 | Risk Level | Low |
 | Story Points | Low |
 
@@ -57,7 +57,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.05.01 |
 | Description | As a player, I want to see the sum of scores of QR codes that I have scanned. |
-| Rationale | Players can view their cumulative scanned QR code score. |
+| Rationale | Players can view their cumulative scanned QR code score on their profile. |
 | Risk Level | Low |
 | Story Points | Low |
 
@@ -65,7 +65,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.06.01 |
 | Description | As a player, I want to see the total number of QR codes that I have scanned. |
-| Rationale | Players can view the total number of QR codes they have scanned. |
+| Rationale | Players can view the total number of QR codes they have scanned on their profile. |
 | Risk Level | Low |
 | Story Points | Low |
 
@@ -73,7 +73,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 01.07.01 |
 | Description | As a player, I want to see other player’s profiles |
-| Rationale | Players can view other player's profiles |
+| Rationale | Players can view other player's profiles. |
 | Risk Level | High |
 | Story Points | Medium |
 
@@ -83,7 +83,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 02.01.01 |
 | Description | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.|
-| Rationale | A player should be able scan QR Codes, and log data about the QR code. (photos and geolocation) |
+| Rationale | After a player scans a QR code, they are prompted to record a photo and geolocation. |
 | Risk Level | High |
 | Story Points | High |
 
@@ -91,7 +91,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 02.02.01 |
 | Description | As a player, I want to be able to comment on QR codes. |
-| Rationale | Player should be able to post comments on QR codes. |
+| Rationale | Player should be able to post and view comments on QR codes. |
 | Risk Level | Medium |
 | Story Points | Low |
 
@@ -99,36 +99,33 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 02.03.01 |
 | Description | As a player, I want to be able to browse QR codes that I own. |
-| Rationale | Have a QR code menu that can be browsed by the player |
+| Rationale | Players can browse a list of codes they have scanned. |
 | Risk Level | Medium |
 | Story Points | Low |
 
-
-# Review This Entry
 | Type  | Information |
 | ------------- | ------------- |
-| User Story ID | 02.01.01 |
+| User Story ID | 02.04.01 |
 | Description | As a player, I want to be able to browse QR codes that other players have scanned. |
-| Rationale | Players can see the QR Codes that other players have scanned on their profiles. (+browse?) |
+| Rationale | Players can browse a list of QR Codes that other players have scanned. |
 | Risk Level | Medium |
 | Story Points | Medium |
 
 | Type  | Information |
 | ------------- | ------------- |
-| User Story ID | 02.02.01 |
+| User Story ID | 02.05.01 |
 | Description | As a player, I want to see that other players have scanned the same QR code. |
-| Rationale | Scannable objects will remember all players that have scanned it. Display this information to players. |
+| Rationale | Scannable objects will list all players that have scanned it. All players can see this list. |
 | Risk Level | Medium |
 | Story Points | Low |
 
 ## [Player QR Codes]()
 
-# Review This Entry
 | Type  | Information |
 | ------------- | ------------- |
 | User Story ID | 03.01.01 |
 | Description | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. |
-| Rationale | A self-QR-Code that enables a pseudo friends list, where you can see your friends game status. |
+| Rationale | "Friends QR Code." A self-QR-Code that enables a pseudo friends list, where you can see your friends game status. |
 | Risk Level | Medium |
 | Story Points | High |
 
@@ -146,7 +143,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 04.01.01 |
 | Description | As a player, I want a profile with a unique username and my contact information.  |
-| Rationale | A players username must be unique and they should be able to add contact information. |
+| Rationale | A players username must be unique and they should be able to add contact information to their profile. |
 | Risk Level | Medium |
 | Story Points | Low |
 
@@ -174,7 +171,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 05.02.01 |
 | Description | As a player, I want to search for nearby QR codes by using geolocation. |
-| Rationale | A player should be able to search QR codes using their location. |
+| Rationale | A player should be able to see a list of nearby QR codes via geolocation. |
 | Risk Level | High |
 | Story Points | High |
 
