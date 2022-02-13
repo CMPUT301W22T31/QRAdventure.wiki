@@ -10,6 +10,7 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Product-Backlog)
+  * [Outline of stories for mid-way point](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Backlog:-Expected-Deliverables-for-Part-3)
 * [User Interface and Storyboard](https://github.com/CMPUT301W22T31/QRAdventure/wiki/User-Interface-and-Storyboard)
 * [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Object-Oriented-Analysis:-CRC-Cards)
 
