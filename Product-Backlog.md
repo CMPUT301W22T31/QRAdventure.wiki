@@ -147,7 +147,6 @@ High = Will take more than a full day to implement.
 | Risk Level | Medium |
 | Story Points | Low |
 
-# Review This Entry
 | Type  | Information |
 | ------------- | ------------- |
 | User Story ID | 04.02.01 |
@@ -166,7 +165,6 @@ High = Will take more than a full day to implement.
 | Risk Level | Medium |
 | Story Points | Medium |
 
-# Review This Entry
 | Type  | Information |
 | ------------- | ------------- |
 | User Story ID | 05.02.01 |
@@ -177,7 +175,6 @@ High = Will take more than a full day to implement.
 
 ## [Location]()
 
-# Review This Entry
 | Type  | Information |
 | ------------- | ------------- |
 | User Story ID | 06.01.01 |
