@@ -13,6 +13,7 @@
   * [Outline of stories for mid-way point](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Backlog:-Expected-Deliverables-for-Part-3)
 * [User Interface and Storyboard](https://github.com/CMPUT301W22T31/QRAdventure/wiki/User-Interface-and-Storyboard)
 * [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Object-Oriented-Analysis:-CRC-Cards)
+* [Link to Project Issues](https://github.com/CMPUT301W22T31/QRAdventure/projects/1)
 
 ## Project Part 3: Half-way Checkpoint
 * TO-DO
