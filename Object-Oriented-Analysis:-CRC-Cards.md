@@ -1,3 +1,3 @@
-### TO-DO
+### Open image for better readability
 
-![](https://cdn.discordapp.com/attachments/928370766448312327/941096443563888640/unknown.png)
+![image](https://user-images.githubusercontent.com/90216633/153917874-0ff9054f-679f-42d1-86ee-cea4772fc7f1.png)
