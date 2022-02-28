@@ -1,19 +1,19 @@
 | US ID | Status | Summary |
 | --- | --- | --- |
-| 01.01.01 | Not Started | Add QR codes to account |
+| 01.01.01 | In Progress | Add QR codes to account |
 | 01.02.01 | Not Started | See QR Codes on account |
 | 01.03.01 | Not Started | Remove QR Codes from account |
 | 01.04.01 | Not Started | See Highest and Lowest Scoring Codes |
 | 01.05.01 | Not Started | See cumulative score |
 | 01.06.01 | Not Started | Count of scanned QR Codes |
-| 01.07.01 | Not Started | See other profiles |
+| 01.07.01 | In Progress | See other profiles |
 | 02.02.01 | Not Started | Comment on QR Codes |
 | 02.03.01 | Not Started | Browse QR Codes they own |
 | 02.05.01 | Not Started | See that others have scanned the same QR Code |
 | 04.01.01 | Not Started | Player profiles have unique username, and has contact info |
-| 04.02.01 | Not Started | No login. Device identifies user |
+| 04.02.01 | In Progress | No login. Device identifies user |
 | 05.01.01 | Not Started | Search for others via username |
-| 08.01.01 | Not Started | Store QR Codes by their hash, not their contents |
+| 08.01.01 | In Progress | Store QR Codes by their hash, not their contents |
 
 
 ## Omissions - will not be implemented for project part 3
