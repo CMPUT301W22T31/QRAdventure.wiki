@@ -10,7 +10,7 @@
 | 02.02.01 | Not Started | Comment on QR Codes |
 | 02.03.01 | Not Started | Browse QR Codes they own |
 | 02.05.01 | Not Started | See that others have scanned the same QR Code |
-| 04.01.01 | Not Started | Player profiles have unique username, and has contact info |
+| 04.01.01 | In Progress | Player profiles have unique username, and has contact info |
 | 04.02.01 | In Progress | No login. Device identifies user |
 | 05.01.01 | In Progress | Search for others via username |
 | 08.01.01 | In Progress | Store QR Codes by their hash, not their contents |
