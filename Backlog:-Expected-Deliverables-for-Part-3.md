@@ -1,7 +1,7 @@
 | US ID | Status | Summary |
 | --- | --- | --- |
 | 01.01.01 | In Progress | Add QR codes to account |
-| 01.02.01 | Not Started | See QR Codes on account |
+| 01.02.01 | In Progress | See QR Codes on account |
 | 01.03.01 | Not Started | Remove QR Codes from account |
 | 01.04.01 | Not Started | See Highest and Lowest Scoring Codes |
 | 01.05.01 | Not Started | See cumulative score |
