@@ -9,7 +9,7 @@
 | [01.07.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/16) | In Progress | See other profiles |
 | [02.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/18) | In Progress | Comment on QR Codes |
 | [02.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/19) | In Progress | Browse QR Codes they own |
-| [02.05.01]() | Not Started | See that others have scanned the same QR Code |
+| [02.05.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/49) | Not Started | See that others have scanned the same QR Code |
 | [04.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/22) | Completed | Player profiles have unique username, and has contact info |
 | [04.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/23) | In Progress | No login. Device identifies user |
 | [05.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/24) | In Progress | Search for others via username |
