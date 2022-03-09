@@ -250,7 +250,7 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 09.02.01 |
 | Description | As an owner, I want to be able to delete QR codes that are bad or malicious. |
-| Rationale | The owner should have ultimate agency over the app he owns. As such, they should be able to delete QR codes they deem problematic. This would prevent access to the QR code on the app. |
+| Rationale | The owner should have ultimate agency over the app he owns. As such, they should be able to delete QR codes they deem problematic. This functionality should be accessible in the app to the owner's account. |
 | Risk Level | High |
 | Story Points | Medium |
 
@@ -258,6 +258,6 @@ High = Will take more than a full day to implement.
 | ------------- | ------------- |
 | User Story ID | 09.03.01 |
 | Description | As an owner, I want to be able to delete players. |
-| Rationale | The owner should have ultimate agency over the app he owns. As such, they should be able to delete players. This would delete the player account and all information associated with that player. |
+| Rationale | The owner should have ultimate agency over the app he owns. As such, they should be able to delete players. This would delete the player account and all information associated with that player. This functionality should be accessible in the app to the owner's account. |
 | Risk Level | High |
 | Story Points | Medium |
