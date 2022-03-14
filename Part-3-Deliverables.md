@@ -1,18 +1,18 @@
 | US ID & Issue Link | Status | Summary |
 | --- | --- | --- |
-| [01.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/10) | Under Review | Add QR codes to account |
-| [01.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/11) | Under Review | See QR Codes on account |
-| [01.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/12) | In Progress | Remove QR Codes from account |
-| [01.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/13) | Under Review | See Highest and Lowest Scoring Codes |
-| [01.05.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/14) | Under Review | See cumulative score |
-| [01.06.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/15) | Under Review | Count of scanned QR Codes |
-| [01.07.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/16) | Under Review | See other profiles |
-| [02.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/18) | In Progress | Comment on QR Codes |
-| [02.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/19) | Under Review | Browse QR Codes they own |
-| [02.05.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/49) | In Progress | See that others have scanned the same QR Code |
+| [01.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/10) | _Completed_ | Add QR codes to account |
+| [01.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/11) | _Completed_ | See QR Codes on account |
+| [01.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/12) | _Completed_ | Remove QR Codes from account |
+| [01.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/13) | _Completed_ | See Highest and Lowest Scoring Codes |
+| [01.05.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/14) | _Completed_ | See cumulative score |
+| [01.06.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/15) | _Completed_ | Count of scanned QR Codes |
+| [01.07.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/16) | _Completed_ | See other profiles |
+| [02.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/18) | _Completed_ | Comment on QR Codes |
+| [02.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/19) | _Completed_ | Browse QR Codes they own |
+| [02.05.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/49) | _Completed_ | See that others have scanned the same QR Code |
 | [04.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/22) | _Completed_ | Player profiles have unique username, and has contact info |
-| [04.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/23) | In Progress | No login. Device identifies user |
-| [05.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/24) | Under Review | Search for others via username |
+| [04.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/23) | _Completed_ | No login. Device identifies user |
+| [05.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/24) | _Completed_ | Search for others via username |
 | [08.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/31) | _Completed_ | Store QR Codes by their hash, not their contents |
 
 
