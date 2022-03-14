@@ -16,4 +16,4 @@
 * [Link to Project Issues](https://github.com/CMPUT301W22T31/QRAdventure/projects/1)
 
 ## Project Part 3: Half-way Checkpoint
-* TO-DO
+* [UML Diagram](https://github.com/CMPUT301W22T31/QRAdventure/wiki/UML-Diagram)
