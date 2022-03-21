@@ -18,3 +18,6 @@
 ## Project Part 3: Half-way Checkpoint
 * [UML Diagram](https://github.com/CMPUT301W22T31/QRAdventure/wiki/UML-Diagram)
 * [Expected Deliverables](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Backlog:-Expected-Deliverables-for-Part-3)
+
+## Project Part 4
+* [Part 4 User Stories](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Part-4-User-Stories)
