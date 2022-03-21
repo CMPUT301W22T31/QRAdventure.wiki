@@ -10,7 +10,7 @@
 | [07.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/28) | In Progress | User ranking for highest scoring code |
 | [07.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/29) | In Progress | User ranking for number of scanned codes |
 | [07.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/30) | In Progress | User ranking for cumulative score |
-| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | --- | After a scan, can optionally decline recording geolocation |
+| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | In Progress | After a scan, can optionally decline recording geolocation |
 | [09.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/33) | --- | Don't store big images online |
 | [09.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/34) | --- | Owner can delete QR codes |
 | [09.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/35) | --- | Owner can delete players |
