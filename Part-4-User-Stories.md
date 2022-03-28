@@ -6,12 +6,12 @@
 | [03.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/21) | In Progress | Login QR |
 | [05.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/25) | --- | Search for nearby QR codes by geolocation |
 | [06.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/26) | In Progress | Map of nearby QR codes by geolocation |
-| [07.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/27) | In Progress | Game-Wide High Scores |
-| [07.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/28) | In Progress | User ranking for highest scoring code |
-| [07.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/29) | In Progress | User ranking for number of scanned codes |
-| [07.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/30) | In Progress | User ranking for cumulative score |
-| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | In Progress | After a scan, can optionally decline recording geolocation |
-| [09.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/33) | In Progress | Don't store big images online |
+| [07.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/27) | Review | Game-Wide High Scores |
+| [07.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/28) | Review | User ranking for highest scoring code |
+| [07.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/29) | Review | User ranking for number of scanned codes |
+| [07.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/30) | Review | User ranking for cumulative score |
+| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | Review| After a scan, can optionally decline recording geolocation |
+| [09.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/33) | Review | Don't store big images online |
 | [09.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/34) | In Progress | Owner can delete QR codes |
 | [09.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/35) | In Progress | Owner can delete players |
 
