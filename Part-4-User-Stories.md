@@ -1,11 +1,11 @@
 | US ID & Issue | Status | Summary |
 | --- | --- | --- |
-| [02.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/17) | In Progress | After scan, option to record photo + geolocation |
+| [02.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/17) | Review | After scan, option to record photo + geolocation |
 | [02.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/48) | Completed | Browse QR Codes that others have scanned |
 | [03.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/20) | In Progress | Friends QR |
 | [03.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/21) | In Progress | Login QR |
 | [05.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/25) | In Progress | Search for nearby QR codes by geolocation |
-| [06.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/26) | In Progress | Map of nearby QR codes by geolocation |
+| [06.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/26) | Review | Map of nearby QR codes by geolocation |
 | [07.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/27) | Review | Game-Wide High Scores |
 | [07.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/28) | Review | User ranking for highest scoring code |
 | [07.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/29) | Review | User ranking for number of scanned codes |
