@@ -1,19 +1,19 @@
 | US ID & Issue | Status | Summary |
 | --- | --- | --- |
-| [02.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/17) | Review | After scan, option to record photo + geolocation |
+| [02.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/17) | Completed | After scan, option to record photo + geolocation |
 | [02.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/48) | Completed | Browse QR Codes that others have scanned |
-| [03.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/20) | In Progress | Friends QR |
-| [03.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/21) | In Progress | Login QR |
-| [05.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/25) | In Progress | Search for nearby QR codes by geolocation |
-| [06.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/26) | Review | Map of nearby QR codes by geolocation |
+| [03.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/20) | Completed | Friends QR |
+| [03.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/21) | Completed | Login QR |
+| [05.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/25) | Completed | Search for nearby QR codes by geolocation |
+| [06.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/26) | Completed | Map of nearby QR codes by geolocation |
 | [07.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/27) | Completed | Game-Wide High Scores |
 | [07.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/28) | Completed | User ranking for highest scoring code |
 | [07.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/29) | Completed | User ranking for number of scanned codes |
 | [07.04.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/30) | Completed | User ranking for cumulative score |
-| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | Review | After a scan, can optionally decline recording geolocation |
+| [08.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/32) | Completed | After a scan, can optionally decline recording geolocation |
 | [09.01.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/33) | Completed | Don't store big images online |
-| [09.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/34) | In Progress | Owner can delete QR codes |
-| [09.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/35) | In Progress | Owner can delete players |
+| [09.02.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/34) | Completed | Owner can delete QR codes |
+| [09.03.01](https://github.com/CMPUT301W22T31/QRAdventure/issues/35) | Completed | Owner can delete players |
 
 
 ## Competed Part 3 Deliverables
