@@ -21,3 +21,5 @@
 
 ## Project Part 4
 * [Part 4 User Stories](https://github.com/CMPUT301W22T31/QRAdventure/wiki/Part-4-User-Stories)
+* [Final UML](https://github.com/CMPUT301W22T31/QRAdventure/wiki/UML-Diagram)
+* [Final UI](https://github.com/CMPUT301W22T31/QRAdventure/wiki/User-Interface-and-Storyboard)
